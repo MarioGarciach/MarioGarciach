@@ -14,7 +14,7 @@
 |----------|-------------|
 | [**NetCraft**](https://netcraft.mariogarcia.es.ht) | Aprende redes, enrutamiento y pentesting gracias a esta plataforma web |
 
-| [**NutriSport**](https://nutrisport.mariogarcia.es.ht/) | Proyecto web-app de entrenamiento, registro de comidas, tracking y monitoreo con IA |ç
+| [**NutriSport**](https://nutrisport.mariogarcia.es.ht/) | Proyecto web-app de entrenamiento, registro de comidas, tracking y monitoreo con IA |
 
 | [**LinguaForensics**](https://linguaforensics.mariogarcia.es.ht/) | Detector de IA sin mentiras, auditoría con datos propios, y escáneres de IA sobre texto - Solo en Español |
 
