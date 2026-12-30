@@ -24,9 +24,9 @@
 
 * **Sistemas:** Linux (Debian, Ubuntu, CentOS, Rocky) · Windows Server (AD, GPO, DNS, DHCP)
 * **Redes y seguridad:** VLANs · pfSense / iptables · Hardening CIS · Nagios / Zabbix · Snort
-* **Automatización:** Bash · PowerShell · Python
+* **Automatización:** Bash · PowerShell · Python · Github Actions · MachineLearning
 * **Bases de datos:** MySQL
-* **Web:** HTML · CSS · JavaScript · Apache / Nginx
+* **Web:** HTML · CSS · JavaScript · Apache / Nginx · Node.js · Next.Js
 
 ---
 
